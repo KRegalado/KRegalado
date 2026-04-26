@@ -1,5 +1,6 @@
 ## Hello 👋 I'm Kim(berly) Regalado
 I'm a third-year undergraduate student at the University of California, Irvine. Currently enrolled as a Game Design and Interactive Media major 👾, and minoring in Information and Computer Science 💻. Please refer to me as Kim 😋.
+
 ---
 
 ### 🔭 I’m currently working on:
